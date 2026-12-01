@@ -9,6 +9,11 @@
 
 html { -webkit-text-size-adjust: 100%; }
 
+/* Desktop: scale the whole layout up to 1.5x, shrinking smoothly on narrower windows so it always fits */
+@media (min-width: 901px) {
+  html { font-size: min(150%, 1.75vw); }
+}
+
 body {
   margin: 0;
   background: var(--bg);
